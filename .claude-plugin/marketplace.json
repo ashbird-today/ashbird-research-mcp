@@ -1,0 +1,17 @@
+{
+  "name": "ashbird",
+  "owner": {
+    "name": "Ashbird",
+    "email": "support@ashbird.today"
+  },
+  "plugins": [
+    {
+      "name": "ashbird-today",
+      "source": "./",
+      "description": "Sourced web research, search and follow-up questions from ashbird.today."
+    }
+  ],
+  "metadata": {
+    "description": "Ashbird's official plugins: sourced web research, search, page capture and monitoring for Claude Code."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ashbird-today",
+  "displayName": "Ashbird Research MCP",
+  "version": "0.1.0",
+  "description": "Sourced web research, search and follow-up questions from ashbird.today, inside Claude Code.",
+  "homepage": "https://ashbird.today/mcp",
+  "author": { "name": "Ashbird", "email": "support@ashbird.today" },
+  "license": "MIT",
+  "keywords": ["research", "search", "web", "sources", "mcp"]
+}

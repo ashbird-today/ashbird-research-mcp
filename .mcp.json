@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ashbird": {
+      "type": "http",
+      "url": "https://ashbird.today/api/mcp"
+    }
+  }
+}
